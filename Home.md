@@ -30,7 +30,7 @@ group :test do
   gem 'simplecov-console'
 ```
 
-*More tips to reduce noise in the output:*
+**Extras: Reduce noise in the output:**
 
 spec_helper.rb or rails_helper.rb
 
