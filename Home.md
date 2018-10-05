@@ -1,7 +1,7 @@
 
 ## With SIMPLECOV [simplecov](https://github.com/colszowka/simplecov) -- by a grateful user
 
-To print the simplecov report at the end only, not for each thread.
+To print the simplecov report after ALL threads are finished, to stop printing for each thread, do:
 
 spec_helper.rb
 
